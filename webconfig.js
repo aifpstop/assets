@@ -1,10 +1,4 @@
-var currentHost = window.location.hostname;
- 
-var defaultApiBase = "https://api.aifps.top";
- 
-if (currentHost === 'cn.aifps.top') {
-    defaultApiBase = "https://apispeed.aifps.top";
-} 
+var defaultApiBase = "https://aifps.online";
 window.webconfig =
 {
     "baseURL": defaultApiBase,
